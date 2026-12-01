@@ -43,7 +43,7 @@
   </main>
 
   <footer>
-    © {{ now() | date(format="%Y") }} {{ config.title }}
+    © {{ now() | date(format="%Y") }} {{ config.author }}
     · <a href="{{ get_url(path='atom.xml', trailing_slash=false) }}">Feed</a>
   </footer>
 
